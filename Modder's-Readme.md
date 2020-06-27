@@ -1,14 +1,14 @@
 # Event Repeater
 
 ## What is Event Repeater?
-Event Repeater was created to satisfy mod needs of repeating the same event without having to make multiple instances.  The tool first was it's own individual content pack mod where you added in the **Event ID's** that you wished to be repeated.  Eventually, it was upgraded to detect it's fields in a Content Patcher's _content.json_.  Now, it has the functions of repeating Events, Dialogue questions, and even Mail sent to the farmer.
+Event Repeater is a framework mod which lets you repeat events, dialogue questions, and mail letters in-game without needing to create duplicate versions. You use it by adding certain properties to the `manifest.json` and `content.json` for your Content Patcher mod.
 
 ***
 
 
 ## Explanation of Mod Use
 ### Declaring Dependency
-There are times you may need to declare Event Repeater as a dependency in your Content Patcher's _manifest.json_.  If this is needed you simply need to paste the following code at the bottom:
+In order to ensure flawless compatibility, you need to declare Event Repeater as a dependency in your Content Patcher's _manifest.json_. You simply need to paste the following code at the bottom:
 ```
  "Dependencies": [
    {
