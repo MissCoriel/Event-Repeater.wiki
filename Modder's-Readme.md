@@ -1,7 +1,7 @@
 # Event Repeater
 
 ## What is Event Repeater?
-Event Repeater is a framework mod which lets you repeat events, dialogue questions, and mail letters in-game without needing to create duplicate versions. You use it by adding certain properties to the `manifest.json` and `content.json` for your Content Patcher mod.
+Event Repeater is a framework mod which lets you repeat events, dialogue questions, and mail letters in-game without needing to create duplicate versions. You use it by adding certain properties to the `manifest.json` and `content.json` for your Content Pack.
 
 ***
 
