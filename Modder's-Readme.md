@@ -52,7 +52,7 @@ The above code shows `"RepeatEvents"` **after** `"Changes"`.  This is the recomm
     ],
    ]
 ```
-The code above is invalid and will cause the Content Patcher mod to crash.
+The code above is invalid and will cause the Content Pack to crash.
 
 ***
 Within the field of `"RepeatEvents"` you must put the **EventID** of the events you wish to have repeated. Each **EventID** must be separated by a comma, even if there is only one **EventID**:
