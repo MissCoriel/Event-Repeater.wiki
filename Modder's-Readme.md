@@ -8,7 +8,7 @@ Event Repeater is a framework mod which lets you repeat events, dialogue questio
 
 ## Explanation of Mod Use
 ### Declaring Dependency
-In order to ensure flawless compatibility, you need to declare Event Repeater as a dependency in your Content Patcher's _manifest.json_. You simply need to paste the following code at the bottom:
+In order to ensure flawless compatibility, you need to declare Event Repeater as a dependency in your Content Pack's _manifest.json_. You simply need to paste the following code at the bottom:
 ```
  "Dependencies": [
    {
