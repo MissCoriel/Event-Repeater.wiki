@@ -158,4 +158,21 @@ This command tells the game to send you the **MailID** you put in.  You do not n
 ```
 responseadd
 ```
-Injects a **ResponseID** within the game.. you can use this in conjunction to `responseforget` to change a dialogue chain.
+No longer works as of 6.3.2
+
+```
+inject
+```
+This command adds the ability to insert IDs manually to _mail, events, _or _response IDs_.  The injector will check to see if the ID already exists to prevent errors.  The following code blocks shows the console command at work:
+```
+inject event 79891000
+``` 
+This injects the **eventID** 79891000 if it is not already within Game1.player.eventSeen.
+```
+inject mail fakeMail
+```
+This injects the **mailID** _fakeMail_ if it is not already within Game1.player.mailReceived.
+```
+inject response 79891000
+```
+This injects the **responseID** 79891000 if it is not already within Game1.player.dialogueQuestionsAnswered.
