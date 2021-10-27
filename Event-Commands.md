@@ -15,3 +15,7 @@ This will tell the Event Repeater to remove all the listed IDs from the _mailRec
 ## forgetResponse
 Similar to the console command, this command will allow you to forget any responses you've made.  
 This will tell the Event Repeater to remove all responses in the _questionsAnswered_ category.
+## timeAdvance
+This event adds a passage of time for your events.  The command will add x hours to the game, where x is the number put in:
+`\timeAdvance 4\' This means the event will advance the time four hours.
+This command is ignored if the resulting time is after 2AM (2600) and can only increase in increments of hours.
