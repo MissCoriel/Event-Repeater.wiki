@@ -176,3 +176,15 @@ This injects the **mailID** _fakeMail_ if it is not already within Game1.player.
 inject response 79891000
 ```
 This injects the **responseID** 79891000 if it is not already within Game1.player.dialogueQuestionsAnswered.
+```
+repeateradd
+```
+This command, if not given an event ID, will save the last seen event in the _manual repeater_.  Event IDs in the manual repeater will repeat as if they were put in an RepeateEvents block.  You may also put an event id such as `repeateradd 79891000`.
+```
+repeatersave
+```
+This command saves the manual repeater list to a text file that can be accessed later.  You must declare a filename, such as `repeatersave example`.  The recent command will save the file as _example.txt_.
+```
+repeaterload
+```
+This command, in association to a file name, will load a saved text file back into the manual repeater.  `repeaterload example` will load example.txt stated from the recent explanation.
