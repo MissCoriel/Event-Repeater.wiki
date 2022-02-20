@@ -188,3 +188,17 @@ This command saves the manual repeater list to a text file that can be accessed 
 repeaterload
 ```
 This command, in association to a file name, will load a saved text file back into the manual repeater.  `repeaterload example` will load example.txt stated from the recent explanation.
+### Manual Repeater
+These commands allow a user to create a file that repeats events they like from other mods instead of forgetting the events manually.
+```
+repeateradd
+```
+This command has an optional parameter.  If you put the command with an Event ID, the command will save the Event ID you put.  (ex: `repeateradd 9078861`)  If no Event ID is given, the last event you were in will be added.  It will then be set to repeat once each day. It will only do this so long as the game is loaded, exiting the game and starting again will clear the manual repeater.
+```
+repeatersave
+```
+This command saves the full list of the manual repeater's added events to a text file for use later.  You must specify a file name (ex: `repeatersave parsnip` will make a parsnip.txt in the mod folder.). This file can be loaded with the next console command.
+```
+repeaterload
+```
+This command requires a filename to load.  Load a txt file into the manual repeater. (ex: `repeaterload parsnip` will load parsnip.txt and add all the event IDs listed.)  You do not have to load your save to load an event file so you can do this right at the start screen.
