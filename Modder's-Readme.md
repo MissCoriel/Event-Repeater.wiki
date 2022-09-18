@@ -141,6 +141,7 @@ These commands are designed to remove IDs from the game:
 eventforget
 ```
 This command will allow you to manually remove an **EventID** from the `eventSeen` list during the game.  Modders can use this command to test an event multiple times in order to see how multiple paths you can take work without reloading a save.  The proper syntax would be `eventforget <EventID>`
+*Update*: You man now use **all** to remove all events seen by the farmer.  This will **NOT** remove the initial event.  This is to prevent possible problems.
 ```
 mailforget
 ```
@@ -176,7 +177,18 @@ This injects the **mailID** _fakeMail_ if it is not already within Game1.player.
 inject response 79891000
 ```
 This injects the **responseID** 79891000 if it is not already within Game1.player.dialogueQuestionsAnswered.
-
+```
+showinfo
+```
+This is a toggle command to enable or disable Hud Messages.  The Hud Messages will show the Event ID of a currently running event as well as a few alerts.
+```
+stopevent
+```
+This command interrupts an event.  It does not set any event flags, but labels the event as seen.  Please be sure to use **eventforget** to remove the event.
+```
+emergencyskip
+```
+This command interrupts an event as if it was *skippable*.  This will not break game progression.
 ### Manual Repeater
 These commands allow a user to create a file that repeats events they like from other mods instead of forgetting the events manually.
 ```
