@@ -141,7 +141,7 @@ These commands are designed to remove IDs from the game:
 eventforget
 ```
 This command will allow you to manually remove an **EventID** from the `eventSeen` list during the game.  Modders can use this command to test an event multiple times in order to see how multiple paths you can take work without reloading a save.  The proper syntax would be `eventforget <EventID>`
-*Update*: You man now use **all** to remove all events seen by the farmer.  This will **NOT** remove the initial event.  This is to prevent possible problems.
+*Update*: You man now use **all** to remove all events seen by the farmer.  This will **NOT** remove the initial event.  This is to prevent possible problems. You may also use **last** to forget the previously seen event.
 ```
 mailforget
 ```
