@@ -177,6 +177,8 @@ This injects the **mailID** _fakeMail_ if it is not already within Game1.player.
 inject response 79891000
 ```
 This injects the **responseID** 79891000 if it is not already within Game1.player.dialogueQuestionsAnswered.
+### Miscellaneous Commands
+These commands were created in 6.4.5.  They assist in event diagnosis or general game quality of life.
 ```
 showinfo
 ```
@@ -184,7 +186,7 @@ This is a toggle command to enable or disable Hud Messages.  The Hud Messages wi
 ```
 stopevent
 ```
-This command interrupts an event.  It does not set any event flags, but labels the event as seen.  Please be sure to use **eventforget** to remove the event.
+This command interrupts an event.  It does not set any event flags, but labels the event as seen.  After a short amount of time, it will forget that event.  This command will also create an EventDumpXXX.txt, where XXX is the eventID (_Example: EventDump79891000.txt_), as well as both a SMAPI error and a label in the Text File indicating where in the event you stopped the event.
 ```
 emergencyskip
 ```
