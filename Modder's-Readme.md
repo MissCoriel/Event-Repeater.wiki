@@ -17,6 +17,24 @@ In order to ensure flawless compatibility, you need to declare Event Repeater as
    },
  ]
 ```
+### Conditional Event Repeating using Content Patcher
+As of 6.5.0, Event Repeater can use Content Patcher-style edits to repeat events, mail, and responses.  This means you can place Content Patcher conditions and tokens.
+```
+{
+    "Action": "EditData",
+    "Target": "Mods/EventRepeater/MailToRepeat",
+    "Entries": {
+         "mailKey1": "null",
+    }
+}```
+The code above states a repeat without conditions.  However, you can use a variety of Content Patcher's conditions using a `When` statement. You are able to set a repeating event, mail, or response by using the following targets:
+```
+Mods/EventRepeater/EventstoRepeat
+Mods/EventRepeater/MailtoRepeat/
+Mods/EventRepeater/ResponsestoRepeat
+```
+For further information on conditions and tokens, please read Pathoschild's Modder Documentation for [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/stable/ContentPatcher/docs/author-guide.md#tokens).
+
 ### Repeating Events
 All events must be within the `RepeatEvents` field.  This field may be at the beginning or end of your _content.json_, however it must not be in the `Changes` field:
 ```
