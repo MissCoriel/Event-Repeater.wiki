@@ -31,7 +31,7 @@ As of 6.5.0, Event Repeater can use Content Patcher-style edits to repeat events
 The code above states a repeat without conditions.  However, you can use a variety of Content Patcher's conditions using a `When` statement. You are able to set a repeating event, mail, or response by using the following targets:
 ```
 Mods/EventRepeater/EventstoRepeat
-Mods/EventRepeater/MailtoRepeat/
+Mods/EventRepeater/MailtoRepeat
 Mods/EventRepeater/ResponsestoRepeat
 ```
 For further information on conditions and tokens, please read Pathoschild's Modder Documentation for [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/stable/ContentPatcher/docs/author-guide.md#tokens).
