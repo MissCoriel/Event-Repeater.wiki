@@ -10,7 +10,7 @@ This will tell Event Repeater to find and remove the event IDs from the _eventsS
 **NOTE:** The forgetEvent command cannot forget the event that is currently playing.
 ## forgetMail
 Similar to the console command, this command will allow you to forget a mail message you've received already.  Similar to how eventForget works, you can place it anywhere in the event and it should look as follows:
-`\mailForget <ID>\` where ID is a string name such as _mailCamp_.  
+`\forgetMail <ID>\` where ID is a string name such as _mailCamp_.  
 This will tell the Event Repeater to remove all the listed IDs from the _mailReceived_ category.
 ## forgetResponse
 Similar to the console command, this command will allow you to forget any responses you've made.  
