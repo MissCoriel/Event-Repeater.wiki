@@ -41,9 +41,9 @@ All events must be within the `RepeatEvents` field.  This field may be at the be
 ```
    "Format": "1.13",
    "RepeatEvents": [
-     63351,
-     48,
-     95994615,
+     "63351",
+     "48",
+     "95994615",
    ],
    "Changes": [ ...
 ```
@@ -65,9 +65,9 @@ The above code shows `"RepeatEvents"` **after** `"Changes"`.  This is the recomm
    "Changes": [
       _Some Content Patcher Data_
    "RepeatEvents": [
-      63351,
-      48,
-      95994615,
+      "63351",
+      "48",
+      "95994615",
     ],
    ]
 ```
@@ -77,16 +77,16 @@ The code above is invalid and will cause the Content Pack to crash.
 Within the field of `"RepeatEvents"` you must put the **EventID** of the events you wish to have repeated. Each **EventID** must be separated by a comma, even if there is only one **EventID**:
 ```
   "RepeatEvents": [
-    69696969,
-    112,
-    7989001,
+    "69696969",
+    "112",
+    "7989001",
    ]
 ```
 The code above indicates that event **69696969, 112,** and **7989001** will remove itself from your seen event list.  Stardew Valley uses _SeenEvent_ to remember what events you've seen and will not let you repeat them unless it was hardcoded to do so.  Event Repeater will search for the listed **EventIDs** and remove them from the list to allow them to be played again at the beginning of the following day.  Should an **EventID** be found withing the _SeenEvent_ list, the **SMAPI Console** will output the following:
 ```
   "Repeatable Event Found! Resetting for the next time! Event ID: <EventID>"
 ```
-This means that the **EventID** can be executed again once it's **Event Preconditions** are met.
+This means that the **EventID** can be executed again once it's **Event Preconditions** are met.  **Please note as of 1.6 Response IDs can be strings instead of numbers.  Use " " even if the ID is a number.**
 
 _(Note:  Event Preconditions are explained and are available at the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Event_data))_
 
@@ -113,15 +113,15 @@ This pertains mostly for out of event Questions asked in an NPC's regular dialog
 These **ResponseIDs** are always numeric and are stored to allow NPCs to speak of certain things depending on your answer.  You can locate your **ResponseIDs** in any dialogue that uses the `$q` and `$r` commands within the dialogue.  The `"RepeatEvents"` field should look as follows:
 ```
   "RepeatResponse": [
-    7989000,
-    7989001,
+    "7989000",
+    "7989001",
    ]
 ```
 The above code covers only one question, as typically a question will carry two **ResponseIDs**.  When these IDs are found within `dialogueQuestionsAnswered`, Event Repeater will remove them and output the following in the **SMAPI Console**:
 ```
 Repeatable Response Found! Resseting: <ResponseID>
 ```
-This will allow the question to reset the next time it is valid to come up.  Using this will allow a modder to cause special events or even change a dialogue chain for the player each time they answer differently.
+This will allow the question to reset the next time it is valid to come up.  Using this will allow a modder to cause special events or even change a dialogue chain for the player each time they answer differently. **Please note as of 1.6 Response IDs can be strings instead of numbers.  Use " " even if the ID is a number.**
 
 ***
 All three Fields can be placed in any order; So long as they are not within each other:
