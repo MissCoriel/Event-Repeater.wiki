@@ -127,14 +127,14 @@ This will allow the question to reset the next time it is valid to come up.  Usi
 All three Fields can be placed in any order; So long as they are not within each other:
 ```
   "RepeatEvents": [
-    7989000,
+    "7989000",
   ],
   "RepeatMail": [
-    partyInvite,
+    "partyInvite",
   ],
   "RepeatResponses": [
-    7989000,
-    7989001,
+    "7989000",
+    "7989001",
   ]
 ```
 ***
