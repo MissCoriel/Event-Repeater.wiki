@@ -229,7 +229,7 @@ repeaterload
 ```
 This command, in association to a file name, will load a saved text file back into the manual repeater.  `repeaterload example` will load example.txt stated from the recent explanation.
 ***
-###Quest Functions
+### Quest Functions
 As of version 6.6, Event Repeater has gained quest functions.
 ```
 searchquest introductions
