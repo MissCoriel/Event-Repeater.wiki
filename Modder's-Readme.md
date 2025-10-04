@@ -199,6 +199,10 @@ This injects the **responseID** 79891000 if it is not already within Game1.playe
 ### Miscellaneous Commands
 These commands were created in 6.4.5.  They assist in event diagnosis or general game quality of life.
 ```
+inject quest 9
+```
+This injects a quest into your questlog.  In this case, **questID** 9 is the Introductions quest. You can search for quests using the **searchquest** command.
+```
 showinfo
 ```
 This is a toggle command to enable or disable Hud Messages.  The Hud Messages will show the Event ID of a currently running event as well as a few alerts.
@@ -224,3 +228,11 @@ This command saves the manual repeater list to a text file that can be accessed 
 repeaterload
 ```
 This command, in association to a file name, will load a saved text file back into the manual repeater.  `repeaterload example` will load example.txt stated from the recent explanation.
+```
+searchquest introductions
+```
+This command is designed to search all loaded quests in Data/Quests.  This will include modded quests.  The search will locate all quests that contain the <criteria> and display them on the console.  The command above would output: `9: Introductions (It would be a nice gesture to introduce yourself around town. Some people might be anxious to meet the new farmer.) -- Social`
+```
+endquest 9
+```
+This command completes the quest with the given ID.  In this case, this will immediately complete the Introductions quest as if you finished it. This means quest rewards will be given to you regardless if you actually done the quest.
